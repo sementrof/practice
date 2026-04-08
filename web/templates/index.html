@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <main class="container">
+    <h1>TaskFlow: управление задачами</h1>
+    <section class="card">
+      <h2>Новая задача</h2>
+      <form id="task-form">
+        <label>
+          Название
+          <input type="text" id="title" required maxlength="120">
+        </label>
+        <label>
+          Описание
+          <textarea id="description" rows="4" maxlength="2000"></textarea>
+        </label>
+        <label>
+          Статус
+          <select id="status">
+            <option value="todo">К выполнению</option>
+            <option value="in_progress">В работе</option>
+            <option value="done">Готово</option>
+          </select>
+        </label>
+        <button type="submit">Создать задачу</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Список задач</h2>
+      <div id="tasks" class="tasks"></div>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
